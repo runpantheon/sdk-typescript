@@ -1,0 +1,32 @@
+{
+  "name": "@runpantheon/sdk",
+  "version": "1.0.2",
+  "description": "Typed TypeScript client for the Pantheon Developer API",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./oauth": {
+      "types": "./src/oauth.ts",
+      "default": "./src/oauth.ts"
+    }
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "6.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runpantheon/sdk-typescript.git"
+  }
+}
