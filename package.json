@@ -1,7 +1,21 @@
 {
   "name": "@runpantheon/sdk",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Typed TypeScript client for the Pantheon Developer API",
+  "keywords": [
+    "pantheon",
+    "api",
+    "sdk",
+    "typescript",
+    "crm",
+    "contacts",
+    "messages",
+    "oauth"
+  ],
+  "homepage": "https://docs.pantheon.run/sdk",
+  "bugs": {
+    "url": "https://github.com/runpantheon/sdk-typescript/issues"
+  },
   "license": "MIT",
   "type": "module",
   "main": "./src/index.ts",
